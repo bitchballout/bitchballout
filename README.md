@@ -1,11 +1,8 @@
-oi
+![bitchballout](banner.png)
 
-sou aroace e agênero
+oi, sou aroace e agênero
 
-tô na era detour da kim petras e n pretendo sair tão cedo
-jeep no repeat, polo depois, freak it quando eu quero barulho
+tô meio de cabeça pra baixo esses dias, mas bem
+breathin no fone, get well soon depois
 
-placa rosa, desvio errado, bota branca
-é isso
-
-🚧
+sem pressa pra nada
