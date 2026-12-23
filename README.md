@@ -2,4 +2,4 @@
 
 [Last.fm](https://www.last.fm/user/bitchballout)
 
-*"escuse me.. love you"*
+*"excuse me, um, i love you"*
